@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-16
+
+### Changed
+
+- **Breaking:** Support `autumn-web` 0.12. The plugin now needs `autumn-web`
+  0.12. Apps on `autumn-web` 0.11 stay on 0.1.0.
+
 ### Added
 
 - `DataTable`: data table v2 as a widget pack (autumn#3414). The server
@@ -17,3 +24,4 @@
   declared keys.
 - `BulkSelection`: decodes the bulk form body.
 - `DatatablePlugin` and `pack()`: install the assets and the stories.
+
