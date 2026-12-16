@@ -54,7 +54,7 @@ stays the light, sort-only table.
 ## Six thinking hats
 
 - **White (facts).** Core `data_table` sorts only. The admin list page
-  uses `q`, `sort`, `dir`, `ids` and `action`. `autumn-web` 0.10 has the
+  uses `q`, `sort`, `dir`, `ids` and `action`. `autumn-web` 0.12 has the
   widget seam, multi-value query decoding and the conformance checks.
   The admin plugin is on crates.io. It cannot use a git dependency.
 - **Red (feelings).** Users want a table that works as links and forms.
